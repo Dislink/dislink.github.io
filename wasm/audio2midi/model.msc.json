@@ -1,0 +1,23 @@
+{
+  "name": "model.msc",
+  "encoding": "gzip",
+  "rawBytes": 225936896,
+  "partSize": 16777216,
+  "compressedBytes": 194924198,
+  "parts": [
+    "model.msc.p00.gz",
+    "model.msc.p01.gz",
+    "model.msc.p02.gz",
+    "model.msc.p03.gz",
+    "model.msc.p04.gz",
+    "model.msc.p05.gz",
+    "model.msc.p06.gz",
+    "model.msc.p07.gz",
+    "model.msc.p08.gz",
+    "model.msc.p09.gz",
+    "model.msc.p10.gz",
+    "model.msc.p11.gz",
+    "model.msc.p12.gz",
+    "model.msc.p13.gz"
+  ]
+}
